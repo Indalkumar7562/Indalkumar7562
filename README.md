@@ -1,4 +1,4 @@
-# `const developer = "Indal Kumar";`
+# `Building software isn't just about writing code — it's about turning a problem into something people can actually use.;`
 
 > **I don't just write code. I turn problems into products.**
 
