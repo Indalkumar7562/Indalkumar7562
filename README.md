@@ -1,19 +1,38 @@
-# `Building software isn't just about writing code — it's about turning a problem into something people can actually use.;`
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00c6ff&height=200&section=header&text=Hi%20There,%20I'm%20Indal%20Kumar&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20MERN%20%7C%20Problem%20Solver&descAlignY=58&descSize=18" width="100%"/>
+
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:your.email@example.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://your-portfolio-link.com">
+  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<a href="https://leetcode.com/YOUR-LEETCODE-HANDLE">
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=Indalkumar7562&color=00c6ff&style=for-the-badge&label=PROFILE+VIEWS)
+![Open to Work](https://img.shields.io/badge/OPEN%20TO%20WORK-success?style=for-the-badge)
+
+</div>
+
+<br/>
 
 > **I don't just write code. I turn problems into products.**
 
-I'm a **final-year B.Tech CSE student at Parul University** focused on becoming a **Software Engineer / Full-Stack Developer**.
+I'm a **final-year B.Tech CSE student at Parul University**, working toward becoming a **Software Engineer / Full-Stack Developer**. I like working across the stack — designing interfaces, building APIs, structuring databases, debugging hard problems, and shipping ideas from `concept → code → deployment`.
 
-I enjoy working across the stack — designing interfaces, building APIs, structuring databases, debugging difficult problems, and taking applications from **`idea → code → deployment`**.
-
-Currently, I'm investing my time in becoming the kind of developer who can **own a feature end-to-end**, not just complete a task.
+Right now I'm focused on becoming the kind of engineer who can **own a feature end-to-end**, not just complete a task.
 
 ---
 
-## ⚡ What You'll Find Here
-
-```text
-┌─────────────────────────────────────────────────────┐
+### ⚡ What You'll Find Here┌─────────────────────────────────────────────────────┐
 │                                                     │
 │   🧠 Problem Solving       → DSA & Algorithms       │
 │   ⚛️ Product Development   → React + MERN           │
