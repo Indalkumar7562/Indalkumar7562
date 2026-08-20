@@ -1,28 +1,6 @@
-<div align="center">
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/indal-kumar-3851881b4) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:indalkumar62073@gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Indalkumar7562) [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Indalkumar/)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00c6ff&height=200&section=header&text=Hi%20There,%20I'm%20Indal%20Kumar&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20MERN%20%7C%20Problem%20Solver&descAlignY=58&descSize=18" width="100%"/>
-
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:your.email@example.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://your-portfolio-link.com">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="https://leetcode.com/YOUR-LEETCODE-HANDLE">
-  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=Indalkumar7562&color=00c6ff&style=for-the-badge&label=PROFILE+VIEWS)
-![Open to Work](https://img.shields.io/badge/OPEN%20TO%20WORK-success?style=for-the-badge)
-
-</div>
-
-<br/>
+[![Profile Views](https://komarev.com/ghpvc/?username=Indalkumar7562&color=00c6ff&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/Indalkumar7562) [![Open to Work](https://img.shields.io/badge/OPEN%20TO%20WORK-success?style=for-the-badge)](https://www.linkedin.com/in/indal-kumar-3851881b4)
 
 > **I don't just write code. I turn problems into products.**
 
@@ -32,15 +10,18 @@ Right now I'm focused on becoming the kind of engineer who can **own a feature e
 
 ---
 
-### ⚡ What You'll Find Here┌─────────────────────────────────────────────────────┐
-│                                                     │
-│   🧠 Problem Solving       → DSA & Algorithms       │
-│   ⚛️ Product Development   → React + MERN           │
-│   ⚙️ Backend Engineering   → Node + Express        │
-│   🗄️ Data                 → MongoDB + SQL          │
-│   ☁️ Deployment            → Cloud & DevOps basics  │
-│   🛠️ Engineering          → Git + REST APIs       │
-│                                                     │
+### ⚡ What You'll Find Here
+
+```
+┌─────────────────────────────────────────────────────┐
+│                                                       │
+│  🧠 Problem Solving      → DSA & Algorithms          │
+│  ⚛️ Product Development  → React + MERN              │
+│  ⚙️ Backend Engineering  → Node + Express             │
+│  🗄️ Data                 → MongoDB + SQL             │
+│  ☁️ Deployment           → Cloud & DevOps basics      │
+│  🛠️ Engineering          → Git + REST APIs           │
+│                                                       │
 └─────────────────────────────────────────────────────┘
 ```
 
@@ -90,27 +71,21 @@ That's why alongside development, I'm continuously strengthening my **DSA, datab
 ## 🧰 My Toolbox
 
 ### Languages
-
 `C` `C++` `Java` `Python` `JavaScript` `SQL`
 
 ### Frontend
-
 `HTML` `CSS` `JavaScript` `React.js` `Tailwind CSS`
 
 ### Backend
-
 `Node.js` `Express.js` `REST APIs`
 
 ### Database
-
 `MongoDB` `MySQL`
 
 ### Developer Tools
-
 `Git` `GitHub` `VS Code`
 
 ### Deployment / Cloud
-
 `AWS` `Vercel` `Render`
 
 ---
@@ -155,20 +130,20 @@ I'm especially interested in teams where I can work on **real products, real use
 
 ## 🌱 Currently Leveling Up
 
-* 📌 Data Structures & Algorithms
-* 📌 Advanced JavaScript & React
-* 📌 Backend architecture
-* 📌 REST API design
-* 📌 Database optimization
-* 📌 Software engineering practices
-* 📌 Cloud & deployment
-* 📌 Building production-ready applications
+- 📌 Data Structures & Algorithms
+- 📌 Advanced JavaScript & React
+- 📌 Backend architecture
+- 📌 REST API design
+- 📌 Database optimization
+- 📌 Software engineering practices
+- 📌 Cloud & deployment
+- 📌 Building production-ready applications
 
 ---
 
 ## 💬 A Little More About Me
 
-```javascript
+```
 while (learning) {
     build();
     solveProblems();
@@ -188,8 +163,11 @@ They're created by **being curious enough to keep figuring things out.**
 
 If you're a **recruiter, developer, founder, or engineer** interested in technology and building products, I'd be happy to connect.
 
-**Open to Software Development & Full-Stack opportunities.**
+📩 **Email:** [indalkumar62073@gmail.com](mailto:indalkumar62073@gmail.com)
+💼 **LinkedIn:** [indal-kumar-3851881b4](https://www.linkedin.com/in/indal-kumar-3851881b4)
+🧑‍💻 **GitHub:** [Indalkumar7562](https://github.com/Indalkumar7562)
+🧠 **LeetCode:** [Indalkumar](https://leetcode.com/u/Indalkumar/)
 
-<br>
+**Open to Software Development & Full-Stack opportunities.**
 
 ### `Build → Learn → Solve → Ship → Repeat.` 🚀
